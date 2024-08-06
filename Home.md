@@ -1,4 +1,4 @@
-### [💡 Database Schema](https://github.com/charlesoller/bonfire/wiki/📑-Database-Schema)
+### [💡 Database Schema](https://github.com/Waris-95/VibR/wiki/%F0%9F%92%A1-Database-Schema)
 Unveil the intricate schema of our powerful PostgreSQL database, the backbone of Bonfire's operations.
 
 ### [📚 User Stories](https://github.com/charlesoller/bonfire/wiki/👨🏽-User-Stories)
