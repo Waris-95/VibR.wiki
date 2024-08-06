@@ -1,7 +1,7 @@
 # 📋 Route Planning
 
 ## 🌐 Websockets Requirement
-For this project, Websockets are required. Refer to the official [Flask-SocketIO documentation](https://flask-socketio.readthedocs.io/en/latest/).
+For this project, Websockets are required. Refer to the official [SocketIO documentation](https://socket.io/docs/v4/).
 
 ## 🌍 Base URL
 All routes begin with: `/api/...`
